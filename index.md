@@ -53,7 +53,7 @@ Bu politikayı değiştirirsek güncel hâli bu sayfada, yeni tarihle yayımlan�
 
 ## İletişim
 
-Sorularını App Store sayfasındaki destek bağlantısından iletebilirsin.
+Sorularını [destek sayfasından](destek) iletebilirsin.
 
 ---
-[English](privacy)
+[English](privacy) · [Destek](destek)

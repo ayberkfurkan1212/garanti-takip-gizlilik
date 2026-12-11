@@ -53,7 +53,7 @@ If this policy changes, the updated version will be published on this page with 
 
 ## Contact
 
-You can reach us through the support link on the App Store page.
+You can reach us through the [support page](support).
 
 ---
-[Türkçe](./)
+[Türkçe](./) · [Support](support)
